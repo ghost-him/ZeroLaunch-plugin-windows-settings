@@ -524,6 +524,7 @@ impl Configurable for WindowsSettingsSource {
                 action: None,
                 detail_action: None,
                 drop: None,
+                link: None,
             },
         }]
     }
